@@ -19,6 +19,9 @@ tailwind.config = {
             boxShadow: {
                 'black': '4px 4px 0 #000',
                 'white': '4px 4px 0 #fff',
+            },
+            spacing: {
+                'project-gap': '16px'
             }
         }
     },
